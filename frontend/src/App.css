@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  background: #2a2a40;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+}
+
+.title { margin-bottom: 5px; color: #4facfe; }
+.subtitle { color: #a0a0b5; font-size: 14px; margin-bottom: 30px; }
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
+
+.btn-enroll { background: #4facfe; color: white; }
+.btn-enroll:hover:not(:disabled) { box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4); transform: translateY(-2px); }
+
+.btn-verify { background: #00f2fe; color: #1e1e2f; }
+.btn-verify:hover:not(:disabled) { box-shadow: 0 4px 15px rgba(0, 242, 254, 0.4); transform: translateY(-2px); }
+
+.btn-record {
+  width: 100%;
+  background: #ff4b2b;
+  color: white;
+  animation: pulse 1.5s infinite;
+  margin-bottom: 20px;
+}
+
+.status-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: pre-line; /* Để hiển thị ký tự \n */
+}
+
+.status-idle { background: rgba(255, 255, 255, 0.05); color: #a0a0b5; border: 1px dashed #555; }
+.status-info { background: rgba(23, 162, 184, 0.2); border: 1px solid #17a2b8; color: #00d2d3; }
+.status-success { background: rgba(40, 167, 69, 0.2); border: 1px solid #28a745; color: #2ecc71; }
+.status-error { background: rgba(220, 53, 69, 0.2); border: 1px solid #dc3545; color: #ff4757; }
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 75, 43, 0.7); }
+  70% { transform: scale(1.02); box-shadow: 0 0 0 10px rgba(255, 75, 43, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 75, 43, 0); }
+}
