@@ -39,3 +39,10 @@ Requirement: Docker Desktop must be installed and running.
 1. Open a terminal in the project root directory:
    ```bash
    docker-compose up --build -d
+   ```
+2. The system will download the pre-trained AI model during the first initialization.
+3. Access the services at the following addresses:
+
+         Web Interface: http://localhost:3000
+
+         API Documentation: http://localhost:8000/docs
